@@ -8,7 +8,7 @@ export default function Footer() {
           KINETIC. Studio & Street Tech — Mock Checkout Demo
         </p>
         <p className="text-sm font-medium tracking-wide text-bone">
-          Made with 🩷 by Pratanu Dolui
+          Made with ❤️ by Pratanu Dolui
         </p>
       </div>
     </footer>

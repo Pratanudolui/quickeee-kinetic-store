@@ -38,4 +38,4 @@ npm run build
 - **What I'd improve with more time**: Add URL-based deep linking, unit tests (Vitest) for coupon and price math, and a persistent order history page.
 
 ---
-**Made with 🩷 by Pratanu Dolui**
+**Made with ❤️ by Pratanu Dolui**

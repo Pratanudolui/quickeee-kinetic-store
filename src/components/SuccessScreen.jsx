@@ -40,7 +40,7 @@ export default function SuccessScreen() {
         (i) => `- ${i.qty}x ${i.name} (${i.variant}) : ${formatINR(i.price * i.qty)}`
       ),
       '',
-      'Made with 🩷 by Pratanu Dolui',
+      'Made with ❤️ by Pratanu Dolui',
     ];
     const blob = new Blob([lines.join('\n')], { type: 'text/plain' });
     const url = URL.createObjectURL(blob);
